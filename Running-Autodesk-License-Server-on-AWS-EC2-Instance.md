@@ -249,12 +249,12 @@ If you did not use the instructions above or if you already had Maya installed i
 
 In the license window, click on **Use a Network License**:
 
-[[/images/adsk_001.PNG| Autodesk_License_Window]]
+[[/images/adsk_001.png| Autodesk_License_Window]]
 
 
 Type the server's ddns address **licenses.company.com** as you defined in the steps above:
 
-[[/images/adsk_002.PNG| LicenseServer_Address]]
+[[/images/adsk_002.png| LicenseServer_Address]]
 
 
 If Maya can successfully reach the server and obtain a valid license, the software will open as expected. To check if you are using the Network license, click on **Help > About Maya**:
