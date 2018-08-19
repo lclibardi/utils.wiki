@@ -264,7 +264,7 @@ If Maya can successfully reach the server and obtain a valid license, the softwa
 
 Then click on the button **Product License Information**, at the bottom:
 
-[[/images/adsk_004.pngc| License_Information]]
+[[/images/adsk_004.png| License_Information]]
 
 
 And you'll be able to verify that the license server is indeed pointing to the correct address:
