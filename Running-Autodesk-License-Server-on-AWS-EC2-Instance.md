@@ -76,6 +76,7 @@ Check if the license server is running:
 
 ## 2. Opening Ports on EC2 from AWS Dashboard:
 The next step is to open the TCP ports **27000** and **2080** from the AWS Dashboard. You can achieve that by creating a security group or adding rules to an existing group. Make sure you set the Source address to the public IP from your company office:
+
 [[/images/sec_group.png | SecurityGroups]]
 
 
@@ -85,14 +86,17 @@ Access the Elastic IP menu and create one, that way we will always have the same
 
 
 We need a subdomain to route traffic to our Amazon EC2 Instance. If you already have a company domain, follow [these instructions](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/migrate-dns-domain-in-use.html). If you have a domain already registered with Amazon, just go into the Route 53 menu and create a **Hosted Zone**, as described in [this page](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/CreatingHostedZone.html):
+
 [[/images/hostedZones.png| hostedZones]]
 
 
 Assuming you have a subdomain with Amazon, click on the link for the zone **companyname.com**:
+
 [[/images/companyzone.png| companyzone]]
 
 
 Then create a Record Set of type "A" with the desired domain name, such as **licenses.company.com**:
+
 [[/images/recordset.png| recordset]]
 
 
@@ -260,9 +264,9 @@ If Maya can successfully reach the server and obtain a valid license, the softwa
 
 Then click on the button **Product License Information**, at the bottom:
 
-[[/images/adsk_004.PNG| License_Information]]
+[[/images/adsk_004.pngc| License_Information]]
 
 
 And you'll be able to verify that the license server is indeed pointing to the correct address:
 
-[[/images/adsk_005.PNG| License_Server]]
+[[/images/adsk_005.png| License_Server]]
